@@ -1,0 +1,18 @@
+{
+    "selected_model": "Random Forest - baseline",
+    "threshold": 0.27,
+    "features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]",
+        "Temperature Difference",
+        "Power [W]"
+    ],
+    "target": "Machine failure",
+    "training_rows": 8000,
+    "random_state": 42,
+    "threshold_source": "Validation dataset"
+}
