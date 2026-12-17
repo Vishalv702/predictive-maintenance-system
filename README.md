@@ -99,7 +99,7 @@ Predictive-Maintenance/
 │   ├── predictive_maintenance_production.joblib
 │   └── production_metadata.json
 ├── notebooks/
-│   └── Predictive_Maintenance_Experiments.ipynb
+│   └── Predictive_Maintenance_Colab_Experiments.ipynb
 ├── .gitignore
 ├── README.md
 └── notes.txt
@@ -116,8 +116,8 @@ Predictive-Maintenance/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/predictive-maintenance.git
-cd predictive-maintenance
+git clone https://github.com/VishalV702/predictive-maintenance-system.git
+cd predictive-maintenance-system
 ```
 
 ### 2. Set up the backend
